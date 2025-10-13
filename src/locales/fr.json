@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "title": "Chine en 240h",
+    "subtitle": "在华240小时，就这样玩",
+    "description": "Générez automatiquement votre itinéraire parfait en Chine en 30 secondes. Conçu spécifiquement pour les voyageurs sans visa de 240 heures."
+  },
+  "pain": {
+    "title": "Horaire serré?",
+    "subtitle": "时间紧，行程乱？"
+  },
+  "solution": {
+    "title": "Auto-Plan en 30s",
+    "subtitle": "30秒生成全程"
+  },
+  "features": {
+    "title": "Pourquoi Nous",
+    "subtitle": "专为免签设计"
+  },
+  "social": {
+    "title": "Vrais Voyageurs",
+    "subtitle": "真实旅客反馈"
+  },
+  "cta": {
+    "title": "Soyez le Premier",
+    "subtitle": "抢先体验"
+  },
+  "footer": {
+    "languages": "Langues"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Quelque chose s'est mal passé"
+  }
+}

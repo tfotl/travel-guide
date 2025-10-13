@@ -1,0 +1,22 @@
+# Netlify redirects file
+# Handle client-side routing for SPA
+/*    /index.html   200
+
+# Security redirects
+/admin/*  https://admin.china240h.com/:splat  301
+/api/*    https://api.china240h.com/:splat   301
+
+# SEO redirects (if needed)
+/home     /                                   301
+/index    /                                   301
+
+# Language redirects (if implementing subdomain strategy)
+# /zh/*     https://zh.china240h.com/:splat   301
+# /en/*     https://en.china240h.com/:splat   301
+
+# Force HTTPS
+http://china240h.com/*    https://china240h.com/:splat    301!
+http://www.china240h.com/*    https://china240h.com/:splat    301!
+
+# Remove www
+https://www.china240h.com/*    https://china240h.com/:splat    301!

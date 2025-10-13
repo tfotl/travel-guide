@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "title": "중국 240시간",
+    "subtitle": "在华240小时，就这样玩",
+    "description": "30초 만에 완벽한 중국 여행 일정을 자동 생성. 240시간 무비자 여행객 전용 설계."
+  },
+  "pain": {
+    "title": "빡빡한 일정?",
+    "subtitle": "时间紧，行程乱？"
+  },
+  "solution": {
+    "title": "30초 자동 계획",
+    "subtitle": "30秒生成全程"
+  },
+  "features": {
+    "title": "왜 우리인가?",
+    "subtitle": "专为免签设计"
+  },
+  "social": {
+    "title": "실제 여행자들",
+    "subtitle": "真实旅客反馈"
+  },
+  "cta": {
+    "title": "첫 번째가 되세요",
+    "subtitle": "抢先体验"
+  },
+  "footer": {
+    "languages": "언어"
+  },
+  "common": {
+    "loading": "로딩 중...",
+    "error": "오류가 발생했습니다"
+  }
+}

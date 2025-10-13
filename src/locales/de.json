@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "title": "China in 240h",
+    "subtitle": "在华240小时，就这样玩",
+    "description": "Generieren Sie automatisch Ihre perfekte China-Reiseroute in 30 Sekunden. Speziell für 240-Stunden-visafreie Reisende entwickelt."
+  },
+  "pain": {
+    "title": "Enger Zeitplan?",
+    "subtitle": "时间紧，行程乱？"
+  },
+  "solution": {
+    "title": "Auto-Plan in 30s",
+    "subtitle": "30秒生成全程"
+  },
+  "features": {
+    "title": "Warum Wir",
+    "subtitle": "专为免签设计"
+  },
+  "social": {
+    "title": "Echte Reisende",
+    "subtitle": "真实旅客反馈"
+  },
+  "cta": {
+    "title": "Seien Sie der Erste",
+    "subtitle": "抢先体验"
+  },
+  "footer": {
+    "languages": "Sprachen"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Etwas ist schief gelaufen"
+  }
+}

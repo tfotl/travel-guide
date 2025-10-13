@@ -1,0 +1,403 @@
+{
+  "hero": {
+    "title": "中国240小时",
+    "subtitle": "免签旅行规划师",
+    "description": "通过AI驱动的行程规划，最大化您在中国的240小时免签体验",
+    "cta": "规划我的行程",
+    "ctaAriaLabel": "开始规划您的中国之旅",
+    "scrollHint": "向下滚动探索",
+    "scrollHintAriaLabel": "向下滚动查看更多内容",
+    "bannerAriaLabel": "中国旅行规划师介绍的主要区域",
+    "backgroundImageAlt": "展示中国旅游目的地的美丽风景",
+    "titleAriaLabel": "中国240小时免签旅行规划师",
+    "subtitleAriaLabel": "中国免签旅行规划师",
+    "toolsRegionAriaLabel": "旅行规划工具区域",
+    "countdownAriaLabel": "免签停留240小时倒计时器",
+    "visaCheckerAriaLabel": "签证资格检查工具",
+    "scrollIndicatorAriaLabel": "向下滚动查看更多内容",
+    "countdown": {
+      "hours": "小时",
+      "minutes": "分钟",
+      "seconds": "秒",
+      "remaining": "剩余"
+    },
+    "visa": {
+      "title": "检查免签资格",
+      "subtitle": "验证您的240小时免签状态",
+      "nationality": "国籍",
+      "entryDate": "入境日期",
+      "port": "入境口岸",
+      "check": "检查签证状态",
+      "checking": "检查中...",
+      "selectCountry": "选择国家",
+      "selectPort": "选择口岸",
+      "qualified": "太好了！您可以使用我们的自动规划",
+      "needVisa": "留下邮箱，我们将发送签证指南",
+      "tryNow": "立即体验",
+      "tryNowAriaLabel": "立即体验中国旅行规划师",
+      "getGuide": "获取指南",
+      "getGuideAriaLabel": "获取您所在国家的签证指南"
+    }
+  },
+  "pain": {
+    "title": "时间紧，行程乱？",
+    "subtitle": "Tight schedule?",
+    "sectionAriaLabel": "旅行痛点和挑战部分",
+    "painPointsListAriaLabel": "常见旅行挑战列表",
+    "points": {
+      "time": {
+        "title": "停留时间短",
+        "description": "复杂的签证规则",
+        "stat": "240小时",
+        "statLabel": "免签限制"
+      },
+      "weather": {
+        "title": "天气突变",
+        "description": "不可预测的天气条件",
+        "stat": "67%",
+        "statLabel": "的行程受天气影响"
+      },
+      "language": {
+        "title": "语言障碍",
+        "description": "沟通交流困难",
+        "stat": "89%",
+        "statLabel": "的游客遇到语言问题"
+      }
+    },
+    "iconAlt": "代表{title}的图标",
+    "statsAriaLabel": "统计数据：{stat} - {label}",
+    "cardAriaLabel": "痛点：{title}。{description}",
+    "cta": {
+      "text": "准备好解决这些问题了吗？",
+      "button": "查看我们的解决方案",
+      "buttonAriaLabel": "导航到解决方案部分，了解我们如何解决这些问题"
+    }
+  },
+  "solution": {
+    "title": "您的完美中国之旅",
+    "subtitle": "AI驱动的行程规划，最大化您的240小时免签体验",
+    "description": "生成完整的北京行程，包含实时天气和交通信息。",
+    "shuffle": "重新生成",
+    "timeUsed": "已用时间",
+    "of": "/",
+    "weather": "天气感知推荐",
+    "timeUsageAriaLabel": "时间使用情况：{used} / {total}",
+    "shuffleAriaLabel": "重新生成行程，剩余 {remaining} 次机会",
+    "generating": "生成中...",
+    "left": "次",
+    "cta": "获取我的行程",
+    "ctaAriaLabel": "获取您的个性化中国行程",
+    "dayBadgeAriaLabel": "第 {day} 天",
+    "activitiesAriaLabel": "第 {day} 天活动安排，{date}",
+    "activityTimeAriaLabel": "活动时间信息",
+    "activityTimeLabel": "活动开始时间：{time}",
+    "activityDurationLabel": "持续时间：{duration}",
+    "locationIconAriaLabel": "位置标记",
+    "activityIconAriaLabel": "{title} 活动图标",
+    "map": {
+      "title": "路线地图",
+      "ariaLabel": "显示旅行路线和兴趣点的交互式地图",
+      "description": "地图显示北京地区，包含前往故宫和长城的路线，以及旅行路径和关键地标"
+    },
+    "weather": {
+      "title": "天气预报",
+      "detailsButtonAriaLabel": "显示详细天气信息",
+      "forecastAriaLabel": "3天天气预报",
+      "dayAriaLabel": "{day}：{temp}，{condition}",
+      "iconAriaLabel": "{condition} 天气图标"
+    }
+  },
+  "features": {
+    "title": "专为免签设计",
+    "subtitle": "Why Us",
+    "sectionAriaLabel": "功能特色和优势区域",
+    "demoAriaLabel": "{feature} 的交互式演示",
+    "mobileCarouselAriaLabel": "移动设备功能轮播",
+    "items": {
+      "timeAware": {
+        "title": "240小时感知",
+        "description": "动态时间追踪，超时提醒",
+        "iconAlt": "时钟图标，代表240小时感知功能"
+      },
+      "weatherFirst": {
+        "title": "天气优先",
+        "description": "下雨自动推荐室内替代方案",
+        "iconAlt": "天气图标，代表天气优先推荐"
+      },
+      "visaSafe": {
+        "title": "签证安全",
+        "description": "合规监控和提醒",
+        "iconAlt": "锁定图标，代表签证安全功能"
+      },
+      "oneClick": {
+        "title": "一键分享",
+        "description": "导出PDF或即时分享",
+        "iconAlt": "分享图标，代表一键分享功能"
+      }
+    }
+  },
+  "social": {
+    "title": "真实旅客反馈",
+    "subtitle": "Real Travelers",
+    "sectionAriaLabel": "社交媒体内容和用户评价区域",
+    "tabsAriaLabel": "社交媒体内容标签页",
+    "tabAriaLabel": "切换到{name}内容",
+    "tabIconAriaLabel": "{name}图标",
+    "twitterPanelAriaLabel": "关于中国旅行的推特帖子",
+    "instagramPanelAriaLabel": "关于中国旅行的Instagram帖子",
+    "storiesPanelAriaLabel": "用户旅行故事和评价",
+    "avatarAlt": "{name}的头像",
+    "verifiedBadgeAriaLabel": "已认证账户",
+    "postImageAlt": "帖子图片：{content}",
+    "instagramImageAlt": "Instagram图片：{caption}",
+    "replyButtonAriaLabel": "回复此帖子（{count}条回复）",
+    "retweetButtonAriaLabel": "转发此帖子（{count}次转发）",
+    "likeButtonAriaLabel": "点赞此帖子（{count}个赞）",
+    "ratingAriaLabel": "{rating}星，满分{max}星",
+    "addStory": {
+      "title": "分享您的中国故事",
+      "description": "通过分享您在中国的精彩经历来帮助其他旅行者",
+      "button": "添加您的故事",
+      "buttonAriaLabel": "打开表单分享您的中国旅行故事"
+    },
+    "modal": {
+      "description": "提交您的中国旅行故事和体验的表单",
+      "storyPlaceholder": "告诉我们您在中国的精彩经历...",
+      "cancelAriaLabel": "取消并关闭故事提交表单",
+      "submitAriaLabel": "提交您的中国旅行故事"
+    }
+  },
+  "cta": {
+    "sectionAriaLabel": "加入等候名单的行动号召部分",
+    "beta": {
+      "title": "抢先体验",
+      "subtitle": "获得早期访问权限",
+      "description": "加入我们的等候名单，产品上线时第一时间通知您。",
+      "button": "加入测试",
+      "buttonAriaLabel": "加入测试版等候名单获得早期访问权限"
+    },
+    "visa": {
+      "title": "获取签证指南",
+      "subtitle": "简化流程",
+      "description": "下载我们的中国旅行签证综合指南。",
+      "button": "获取签证指南",
+      "buttonAriaLabel": "下载中国签证综合指南"
+    },
+    "countdown": {
+      "text": "发布倒计时",
+      "days": "天",
+      "label": "发布倒计时",
+      "ariaLabel": "产品将在{days}天后发布"
+    },
+    "form": {
+      "title": "加入我们的等候名单",
+      "email": "邮箱",
+      "emailPlaceholder": "请输入您的邮箱地址",
+      "emailAriaLabel": "输入您的邮箱地址以加入等候名单",
+      "country": "国家",
+      "countryPlaceholder": "选择您的国家",
+      "countryAriaLabel": "选择您的居住国家",
+      "travelMonth": "旅行月份",
+      "optional": "可选",
+      "travelMonthPlaceholder": "您计划何时旅行？",
+      "travelMonthAriaLabel": "选择您的首选旅行月份（可选）",
+      "submitting": "正在加入...",
+      "submittingAriaLabel": "正在提交您的等候名单注册，请稍候",
+      "privacy": "加入即表示您同意我们的{privacyLink}和{termsLink}。",
+      "privacyPolicy": "隐私政策",
+      "termsOfService": "服务条款",
+      "errors": {
+        "invalidEmail": "请输入有效的邮箱地址",
+        "countryRequired": "请选择您的国家"
+      }
+    },
+    "stats": {
+      "title": "平台统计",
+      "waitlist": "等候名单",
+      "countries": "国家",
+      "visaFree": "免签时长",
+      "planning": "规划时间",
+      "waitlistAriaLabel": "超过{count}人在等候名单中",
+      "countriesAriaLabel": "在超过50个国家可用",
+      "visaFreeAriaLabel": "240小时免签旅行信息",
+      "planningAriaLabel": "仅需30秒即可规划您的行程"
+    },
+    "success": {
+      "title": "欢迎加入等候名单！",
+      "message": "谢谢！您是第{position}位。我们会在产品发布时通知您。",
+      "shareLabel": "与朋友分享",
+      "shareTwitter": "在Twitter上分享",
+      "shareTwitterAriaLabel": "在Twitter上分享您的等候名单位置",
+      "copyLink": "复制分享链接",
+      "copyLinkAriaLabel": "复制可分享链接到剪贴板",
+      "closeAriaLabel": "关闭成功模态框"
+    }
+  },
+  "footer": {
+    "languages": "语言",
+    "pressKit": "媒体资料包",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "contact": "联系我们",
+    "social": "关注我们",
+    "brand": {
+      "title": "品牌信息",
+      "description": "中国240小时免签旅行规划师"
+    },
+    "quickLinks": {
+      "title": "快速链接",
+      "home": "首页",
+      "features": "功能特色",
+      "demo": "演示",
+      "pressKit": "媒体资料包",
+      "homeAriaLabel": "导航到首页部分",
+      "featuresAriaLabel": "导航到功能特色部分",
+      "demoAriaLabel": "导航到演示部分",
+      "pressKitAriaLabel": "下载媒体资料包"
+    },
+    "contact": {
+      "title": "联系方式与法律",
+      "email": "商务邮箱",
+      "telegram": "Telegram频道",
+      "emailAriaLabel": "发送邮件至 business{'@'}china240h.com",
+      "telegramAriaLabel": "加入我们的Telegram频道（在新标签页中打开）"
+    },
+    "legal": {
+      "privacy": "隐私政策",
+      "terms": "服务条款",
+      "privacyAriaLabel": "阅读我们的隐私政策",
+      "termsAriaLabel": "阅读我们的服务条款"
+    },
+    "download": {
+      "title": "下载应用",
+      "available": "可在以下平台下载",
+      "getOn": "在以下平台获取",
+      "iosAriaLabel": "从App Store下载应用",
+      "androidAriaLabel": "从Google Play下载应用"
+    },
+    "language": {
+      "title": "语言选择器",
+      "selectAriaLabel": "选择语言",
+      "currentLanguage": "当前语言：中文"
+    },
+    "social": {
+      "title": "社交媒体",
+      "followUs": "关注我们",
+      "twitterAriaLabel": "在Twitter上关注我们（在新标签页中打开）",
+      "telegramAriaLabel": "加入我们的Telegram频道（在新标签页中打开）",
+      "emailAriaLabel": "发送邮件给我们（打开邮件客户端）"
+    },
+    "copyright": {
+      "title": "版权信息",
+      "text": "© {year} China 240h. 保留所有权利。",
+      "disclaimer": "本服务与中国政府无关联。"
+    },
+    "pressKit": {
+      "title": "媒体资料包",
+      "description": "下载我们完整的媒体资料包，包括标志、截图和新闻材料。",
+      "contentsTitle": "媒体资料包内容",
+      "actionsTitle": "媒体资料包操作",
+      "contents": {
+        "logos": "品牌标志",
+        "screenshots": "应用截图",
+        "video": "演示视频",
+        "pressRelease": "新闻稿"
+      },
+      "download": "下载资料包",
+      "downloadAriaLabel": "下载媒体资料包ZIP文件",
+      "cancelAriaLabel": "取消并关闭媒体资料包模态框"
+    }
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "出现错误",
+    "retry": "重试",
+    "close": "关闭",
+    "closeAriaLabel": "关闭对话框",
+    "cancel": "取消",
+    "submit": "提交",
+    "success": "成功",
+    "next": "下一个",
+    "previous": "上一个"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "lastUpdated": "最后更新：{date}",
+    "introduction": {
+      "title": "简介",
+      "content": "本隐私政策描述了在华240小时（\"我们\"、\"我们的\"或\"我们\"）在您使用我们的旅行规划服务时如何收集、使用和保护您的个人信息。"
+    },
+    "dataCollection": {
+      "title": "我们收集的信息",
+      "content": "我们收集您直接向我们提供的信息，例如当您创建账户、加入等候名单或联系我们时。这可能包括您的姓名、电子邮件地址、国籍和旅行偏好。"
+    },
+    "dataUsage": {
+      "title": "我们如何使用您的信息",
+      "content": "我们使用收集的信息来提供、维护和改进我们的服务，与您沟通，并遵守法律义务。"
+    },
+    "dataSharing": {
+      "title": "信息共享",
+      "content": "除本政策中描述的情况外，我们不会在未经您同意的情况下出售、交易或以其他方式将您的个人信息转让给第三方。"
+    },
+    "cookies": {
+      "title": "Cookie和跟踪",
+      "content": "我们使用Cookie和类似技术来增强您的体验、分析使用模式并改进我们的服务。"
+    },
+    "userRights": {
+      "title": "您的权利",
+      "content": "您有权访问、更新或删除您的个人信息。您也可以选择退出我们的某些通信。"
+    },
+    "contact": {
+      "title": "联系我们",
+      "content": "如果您对本隐私政策有任何疑问，请通过privacy@chinain240h.com联系我们"
+    },
+    "backToHome": "返回首页"
+  },
+  "terms": {
+    "title": "服务条款",
+    "lastUpdated": "最后更新：{date}",
+    "acceptance": {
+      "title": "条款接受",
+      "content": "通过访问和使用在华240小时，您接受并同意受本协议条款和条件的约束。"
+    },
+    "services": {
+      "title": "服务描述",
+      "content": "在华240小时提供专为240小时免签入华旅客设计的自动化旅行行程规划服务。"
+    },
+    "userResponsibilities": {
+      "title": "用户责任",
+      "content": "您有责任确保您对我们服务的使用符合所有适用的法律法规，包括签证要求和旅行限制。"
+    },
+    "disclaimer": {
+      "title": "免责声明",
+      "content": "我们服务提供的信息仅供一般指导。我们不保证任何信息的准确性、完整性或可靠性。"
+    },
+    "limitation": {
+      "title": "责任限制",
+      "content": "在任何情况下，在华240小时均不对任何间接、偶然、特殊、后果性或惩罚性损害承担责任。"
+    },
+    "modifications": {
+      "title": "修改",
+      "content": "我们保留随时修改这些条款的权利。您继续使用服务即表示接受修改后的条款。"
+    },
+    "contact": {
+      "title": "联系信息",
+      "content": "有关这些服务条款的问题，请通过legal@chinain240h.com联系我们"
+    },
+    "backToHome": "返回首页"
+  },
+  "seo": {
+    "siteTitle": "在华240小时免签旅行规划师",
+    "siteDescription": "规划您的完美中国240小时免签之旅。30秒内自动生成个性化行程，提供天气感知推荐。",
+    "keywords": "中国过境签证, 240小时免签, 中国行程规划, 中国旅游, 免签旅行, 北京, 上海, 广州, 旅游指南"
+  },
+  "accessibility": {
+    "skipToMain": "跳转到主要内容",
+    "openMenu": "打开导航菜单",
+    "closeMenu": "关闭导航菜单",
+    "loading": "内容加载中，请稍候",
+    "error": "加载内容时发生错误",
+    "countdownTimer": "免签时间剩余倒计时",
+    "countdownProgress": "剩余时间：240小时的{progress}%"
+  }
+}

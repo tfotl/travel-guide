@@ -1,0 +1,106 @@
+{
+  "hero": {
+    "title": "China en 240h",
+    "subtitle": "在华240小时，就这样玩",
+    "description": "Genera automáticamente tu itinerario perfecto por China en 30 segundos. Diseñado específicamente para viajeros sin visa de 240 horas.",
+    "countdown": {
+      "hours": "Horas",
+      "minutes": "Minutos",
+      "seconds": "Segundos", 
+      "remaining": "Restantes"
+    },
+    "visa": {
+      "title": "Verificar Elegibilidad de Visa",
+      "nationality": "Nacionalidad",
+      "entryDate": "Fecha de Entrada",
+      "port": "Puerto de Entrada",
+      "check": "Verificar",
+      "qualified": "¡Genial! Puedes usar nuestro auto-plan",
+      "needVisa": "Deja tu email, te enviaremos la guía de visa",
+      "tryNow": "Probar Ahora"
+    }
+  },
+  "pain": {
+    "title": "¿Horario apretado?",
+    "subtitle": "时间紧，行程乱？",
+    "points": [
+      {
+        "title": "Estancia corta",
+        "description": "Reglas de visa complejas"
+      },
+      {
+        "title": "Sorpresa del clima",
+        "description": "Condiciones impredecibles"
+      },
+      {
+        "title": "Barrera del idioma",
+        "description": "Desafíos de comunicación"
+      }
+    ]
+  },
+  "solution": {
+    "title": "Auto-Plan en 30s",
+    "subtitle": "30秒生成全程",
+    "description": "Genera un itinerario completo de Beijing con clima y transporte en tiempo real.",
+    "shuffle": "Mezclar",
+    "timeUsed": "Tiempo total usado",
+    "of": "de",
+    "weather": "Recomendaciones conscientes del clima"
+  },
+  "features": {
+    "title": "Por Qué Nosotros",
+    "subtitle": "专为免签设计",
+    "items": [
+      {
+        "title": "Consciente de 240h",
+        "description": "Seguimiento dinámico del tiempo con alertas de exceso"
+      },
+      {
+        "title": "Clima Primero",
+        "description": "Alternativas automáticas en interiores cuando llueve"
+      },
+      {
+        "title": "Visa Segura",
+        "description": "Monitoreo de cumplimiento y alertas"
+      },
+      {
+        "title": "Compartir con Un Clic",
+        "description": "Exportar a PDF o compartir instantáneamente"
+      }
+    ]
+  },
+  "social": {
+    "title": "Viajeros Reales",
+    "subtitle": "真实旅客反馈",
+    "addStory": "Añade tu historia"
+  },
+  "cta": {
+    "title": "Sé el Primero",
+    "subtitle": "抢先体验",
+    "description": "Únete a nuestra lista de espera y recibe notificaciones cuando lancemos.",
+    "email": "Email",
+    "country": "País",
+    "travelMonth": "Mes de Viaje (Opcional)",
+    "submit": "Unirse a Beta",
+    "getVisaGuide": "Obtener Guía de Visa",
+    "success": "¡Gracias! Eres el #{number} en la lista",
+    "share": "Compartir",
+    "launchesIn": "El producto se lanza en {days} días"
+  },
+  "footer": {
+    "languages": "Idiomas",
+    "pressKit": "Kit de Medios",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "contact": "Contacto",
+    "social": "Síguenos"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal",
+    "retry": "Reintentar",
+    "close": "Cerrar",
+    "next": "Siguiente",
+    "previous": "Anterior"
+  }
+}

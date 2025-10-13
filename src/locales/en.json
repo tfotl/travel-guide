@@ -1,0 +1,402 @@
+{
+  "hero": {
+    "title": "China 240h",
+    "subtitle": "Visa-Free Travel Planner",
+    "description": "Maximize your 240-hour visa-free experience in China with AI-powered itinerary planning",
+    "cta": "Plan My Trip",
+    "ctaAriaLabel": "Start planning your China trip",
+    "scrollHint": "Scroll to explore",
+    "scrollHintAriaLabel": "Scroll down to explore more content",
+    "bannerAriaLabel": "Hero section with China travel planner introduction",
+    "backgroundImageAlt": "Beautiful landscape of China showcasing travel destinations",
+    "titleAriaLabel": "China 240 hour visa-free travel planner",
+    "subtitleAriaLabel": "Visa-free travel planner for China",
+    "toolsRegionAriaLabel": "Travel planning tools section",
+    "countdownAriaLabel": "240-hour countdown timer for visa-free stay",
+    "visaCheckerAriaLabel": "Visa eligibility checker tool",
+    "scrollIndicatorAriaLabel": "Scroll down to explore more content",
+    "countdown": {
+      "hours": "Hours",
+      "minutes": "Minutes", 
+      "seconds": "Seconds",
+      "remaining": "Remaining"
+    },
+    "visa": {
+      "title": "Check Visa-Free Eligibility",
+      "subtitle": "Verify your 240-hour visa-free status",
+      "nationality": "Nationality",
+      "entryDate": "Entry Date",
+      "port": "Entry Port",
+      "check": "Check",
+      "checking": "Checking...",
+      "selectCountry": "Select Country",
+      "selectPort": "Select Port",
+      "qualified": "Great! You can use our auto-plan",
+      "needVisa": "Leave your email, we'll send visa guide",
+      "tryNow": "Try Now",
+      "tryNowAriaLabel": "Try the China travel planner now",
+      "getGuide": "Get Guide",
+      "getGuideAriaLabel": "Get visa guide for your country"
+    }
+  },
+  "pain": {
+    "title": "Tight schedule?",
+    "subtitle": "Messy itinerary?",
+    "sectionAriaLabel": "Travel pain points and challenges section",
+    "painPointsListAriaLabel": "List of common travel challenges",
+    "points": {
+      "time": {
+        "title": "Short stay",
+        "description": "Complex visa rules",
+        "stat": "240h",
+        "statLabel": "visa-free limit"
+      },
+      "weather": {
+        "title": "Weather surprise", 
+        "description": "Unpredictable conditions",
+        "stat": "67%",
+        "statLabel": "of trips affected by weather"
+      },
+      "language": {
+        "title": "Language barrier",
+        "description": "Communication challenges",
+        "stat": "89%",
+        "statLabel": "struggle with language"
+      }
+    },
+    "iconAlt": "Icon representing {title}",
+    "statsAriaLabel": "Statistic: {stat} - {label}",
+    "cardAriaLabel": "Pain point: {title}. {description}",
+    "cta": {
+      "text": "Ready to solve these problems?",
+      "button": "See Our Solution",
+      "buttonAriaLabel": "Navigate to solution section to see how we solve these problems"
+    }
+  },
+  "solution": {
+    "title": "Your Perfect China Journey",
+    "subtitle": "AI-powered itinerary that maximizes your 240-hour visa-free experience",
+    "shuffle": "Shuffle",
+    "timeUsed": "Time Used",
+    "of": "of",
+    "weather": "Weather-aware recommendations",
+    "timeUsageAriaLabel": "Time usage: {used} out of {total} total",
+    "shuffleAriaLabel": "Shuffle itinerary, {remaining} shuffles remaining",
+    "generating": "Generating...",
+    "left": "left",
+    "cta": "Get My Itinerary",
+    "ctaAriaLabel": "Get your personalized China itinerary",
+    "dayBadgeAriaLabel": "Day {day}",
+    "activitiesAriaLabel": "Activities for day {day}, {date}",
+    "activityTimeAriaLabel": "Activity timing information",
+    "activityTimeLabel": "Activity starts at {time}",
+    "activityDurationLabel": "Duration: {duration}",
+    "locationIconAriaLabel": "Location marker",
+    "activityIconAriaLabel": "Activity icon for {title}",
+    "map": {
+      "title": "Route Map",
+      "ariaLabel": "Interactive map showing travel route and points of interest",
+      "description": "Map displaying Beijing area with route to Forbidden City and Great Wall, including travel path and key landmarks"
+    },
+    "weather": {
+      "title": "Weather Forecast",
+      "detailsButtonAriaLabel": "Show detailed weather information",
+      "forecastAriaLabel": "3-day weather forecast",
+      "dayAriaLabel": "{day}: {temp}, {condition}",
+      "iconAriaLabel": "Weather icon for {condition}"
+    }
+  },
+  "features": {
+    "title": "Why Us",
+    "subtitle": "专为免签设计",
+    "sectionAriaLabel": "Features and benefits section",
+    "demoAriaLabel": "Interactive demo for {feature}",
+    "mobileCarouselAriaLabel": "Features carousel for mobile devices",
+    "items": {
+      "timeAware": {
+        "title": "240h-Aware",
+        "description": "Dynamic time tracking with overstay alerts",
+        "iconAlt": "Clock icon representing 240-hour time tracking"
+      },
+      "weatherFirst": {
+        "title": "Weather-First", 
+        "description": "Auto indoor alternatives when raining",
+        "iconAlt": "Weather icon representing weather-based recommendations"
+      },
+      "visaSafe": {
+        "title": "Visa-Safe",
+        "description": "Compliance monitoring and alerts",
+        "iconAlt": "Shield icon representing visa compliance"
+      },
+      "oneClick": {
+        "title": "One-Click Share",
+        "description": "Export to PDF or share instantly",
+        "iconAlt": "Share icon representing one-click sharing"
+      }
+    }
+  },
+  "social": {
+    "title": "Real Travelers",
+    "subtitle": "Real traveler feedback",
+    "sectionAriaLabel": "Social media content and user testimonials section",
+    "tabsAriaLabel": "Social media content tabs",
+    "tabAriaLabel": "Switch to {name} content",
+    "tabIconAriaLabel": "{name} icon",
+    "twitterPanelAriaLabel": "Twitter posts about China travel",
+    "instagramPanelAriaLabel": "Instagram posts about China travel",
+    "storiesPanelAriaLabel": "User travel stories and reviews",
+    "avatarAlt": "{name}'s profile picture",
+    "verifiedBadgeAriaLabel": "Verified account",
+    "postImageAlt": "Image from post: {content}",
+    "instagramImageAlt": "Instagram image: {caption}",
+    "replyButtonAriaLabel": "Reply to this post ({count} replies)",
+    "retweetButtonAriaLabel": "Retweet this post ({count} retweets)",
+    "likeButtonAriaLabel": "Like this post ({count} likes)",
+    "ratingAriaLabel": "{rating} out of {max} stars",
+    "addStory": {
+      "title": "Share Your China Story",
+      "description": "Help other travelers by sharing your amazing China experience",
+      "button": "Add Your Story",
+      "buttonAriaLabel": "Open form to share your China travel story"
+    },
+    "modal": {
+      "description": "Form to submit your China travel story and experience",
+      "storyPlaceholder": "Tell us about your amazing experience in China...",
+      "cancelAriaLabel": "Cancel and close the story submission form",
+      "submitAriaLabel": "Submit your China travel story"
+    }
+  },
+  "cta": {
+    "sectionAriaLabel": "Call to action section for joining the waitlist",
+    "beta": {
+      "title": "Be the First",
+      "subtitle": "Get Early Access",
+      "description": "Join our waitlist and be notified when we launch.",
+      "button": "Join Beta",
+      "buttonAriaLabel": "Join the beta waitlist for early access"
+    },
+    "visa": {
+      "title": "Get Your Visa Guide",
+      "subtitle": "Simplified Process",
+      "description": "Download our comprehensive visa guide for China travel.",
+      "button": "Get Visa Guide",
+      "buttonAriaLabel": "Download the comprehensive China visa guide"
+    },
+    "countdown": {
+      "text": "Launch in",
+      "days": "days",
+      "label": "Launch Countdown",
+      "ariaLabel": "Product launches in {days} days"
+    },
+    "form": {
+      "title": "Join Our Waitlist",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email address",
+      "emailAriaLabel": "Enter your email address to join the waitlist",
+      "country": "Country",
+      "countryPlaceholder": "Select your country",
+      "countryAriaLabel": "Select your country of residence",
+      "travelMonth": "Travel Month",
+      "optional": "Optional",
+      "travelMonthPlaceholder": "When do you plan to travel?",
+      "travelMonthAriaLabel": "Select your preferred travel month (optional)",
+      "submitting": "Joining...",
+      "submittingAriaLabel": "Submitting your waitlist registration, please wait",
+      "privacy": "By joining, you agree to our {privacyLink} and {termsLink}.",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service",
+      "errors": {
+        "invalidEmail": "Please enter a valid email address",
+        "countryRequired": "Please select your country"
+      }
+    },
+    "stats": {
+      "title": "Platform Statistics",
+      "waitlist": "On Waitlist",
+      "countries": "Countries",
+      "visaFree": "Visa-Free Hours",
+      "planning": "Planning Time",
+      "waitlistAriaLabel": "Over {count} people on the waitlist",
+      "countriesAriaLabel": "Available in over 50 countries",
+      "visaFreeAriaLabel": "240 hours of visa-free travel information",
+      "planningAriaLabel": "Plan your trip in just 30 seconds"
+    },
+    "success": {
+      "title": "Welcome to the Waitlist!",
+      "message": "Thanks! You're #{position} on the list. We'll notify you when we launch.",
+      "shareLabel": "Share with friends",
+      "shareTwitter": "Share on Twitter",
+      "shareTwitterAriaLabel": "Share your waitlist position on Twitter",
+      "copyLink": "Copy Share Link",
+      "copyLinkAriaLabel": "Copy shareable link to clipboard",
+      "closeAriaLabel": "Close success modal"
+    }
+  },
+  "footer": {
+    "languages": "Languages",
+    "pressKit": "Media Kit",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service", 
+    "contact": "Contact",
+    "social": "Follow Us",
+    "brand": {
+      "title": "Brand Information",
+      "description": "China 240-Hour Visa-Free Trip Planner"
+    },
+    "quickLinks": {
+      "title": "Quick Links",
+      "home": "Home",
+      "features": "Features",
+      "demo": "Demo",
+      "pressKit": "Press Kit",
+      "homeAriaLabel": "Navigate to home section",
+      "featuresAriaLabel": "Navigate to features section",
+      "demoAriaLabel": "Navigate to demo section",
+      "pressKitAriaLabel": "Download press kit"
+    },
+    "contact": {
+      "title": "Contact & Legal",
+      "email": "Business Email",
+      "telegram": "Telegram Channel",
+      "emailAriaLabel": "Send email to business{'@'}china240h.com",
+      "telegramAriaLabel": "Join our Telegram channel (opens in new tab)"
+    },
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "privacyAriaLabel": "Read our privacy policy",
+      "termsAriaLabel": "Read our terms of service"
+    },
+    "download": {
+      "title": "Download App",
+      "available": "Available on the",
+      "getOn": "Get it on",
+      "iosAriaLabel": "Download app from App Store",
+      "androidAriaLabel": "Download app from Google Play"
+    },
+    "language": {
+      "title": "Language Selector",
+      "selectAriaLabel": "Select language",
+      "currentLanguage": "Current language: English"
+    },
+    "social": {
+      "title": "Social Media",
+      "followUs": "Follow Us",
+      "twitterAriaLabel": "Follow us on Twitter (opens in new tab)",
+      "telegramAriaLabel": "Join our Telegram channel (opens in new tab)",
+      "emailAriaLabel": "Send us an email (opens email client)"
+    },
+    "copyright": {
+      "title": "Copyright Information",
+      "text": "© {year} China 240h. All rights reserved.",
+      "disclaimer": "This service is not affiliated with the Chinese government."
+    },
+    "pressKit": {
+      "title": "Press Kit",
+      "description": "Download our complete media kit including logos, screenshots, and press materials.",
+      "contentsTitle": "Press Kit Contents",
+      "actionsTitle": "Press Kit Actions",
+      "contents": {
+        "logos": "Brand Logos",
+        "screenshots": "App Screenshots", 
+        "video": "Demo Video",
+        "pressRelease": "Press Release"
+      },
+      "download": "Download Kit",
+      "downloadAriaLabel": "Download press kit ZIP file",
+      "cancelAriaLabel": "Cancel and close press kit modal"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "close": "Close",
+    "closeAriaLabel": "Close dialog",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "success": "Success",
+    "next": "Next",
+    "previous": "Previous"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: {date}",
+    "introduction": {
+      "title": "Introduction",
+      "content": "This Privacy Policy describes how China in 240h ('we', 'our', or 'us') collects, uses, and protects your personal information when you use our travel planning service."
+    },
+    "dataCollection": {
+      "title": "Information We Collect",
+      "content": "We collect information you provide directly to us, such as when you create an account, join our waitlist, or contact us. This may include your name, email address, nationality, and travel preferences."
+    },
+    "dataUsage": {
+      "title": "How We Use Your Information",
+      "content": "We use the information we collect to provide, maintain, and improve our services, communicate with you, and comply with legal obligations."
+    },
+    "dataSharing": {
+      "title": "Information Sharing",
+      "content": "We do not sell, trade, or otherwise transfer your personal information to third parties without your consent, except as described in this policy."
+    },
+    "cookies": {
+      "title": "Cookies and Tracking",
+      "content": "We use cookies and similar technologies to enhance your experience, analyze usage patterns, and improve our services."
+    },
+    "userRights": {
+      "title": "Your Rights",
+      "content": "You have the right to access, update, or delete your personal information. You may also opt out of certain communications from us."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "content": "If you have any questions about this Privacy Policy, please contact us at privacy@chinain240h.com"
+    },
+    "backToHome": "Back to Home"
+  },
+  "terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: {date}",
+    "acceptance": {
+      "title": "Acceptance of Terms",
+      "content": "By accessing and using China in 240h, you accept and agree to be bound by the terms and provision of this agreement."
+    },
+    "services": {
+      "title": "Description of Service",
+      "content": "China in 240h provides automated travel itinerary planning services specifically designed for 240-hour visa-free travelers to China."
+    },
+    "userResponsibilities": {
+      "title": "User Responsibilities",
+      "content": "You are responsible for ensuring that your use of our service complies with all applicable laws and regulations, including visa requirements and travel restrictions."
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "content": "The information provided by our service is for general guidance only. We do not guarantee the accuracy, completeness, or reliability of any information."
+    },
+    "limitation": {
+      "title": "Limitation of Liability",
+      "content": "In no event shall China in 240h be liable for any indirect, incidental, special, consequential, or punitive damages."
+    },
+    "modifications": {
+      "title": "Modifications",
+      "content": "We reserve the right to modify these terms at any time. Your continued use of the service constitutes acceptance of the modified terms."
+    },
+    "contact": {
+      "title": "Contact Information",
+      "content": "For questions about these Terms of Service, please contact us at legal@chinain240h.com"
+    },
+    "backToHome": "Back to Home"
+  },
+  "seo": {
+    "siteTitle": "China 240-Hour Visa-Free Trip Planner",
+    "siteDescription": "Plan your perfect China trip in 240 hours visa-free. Auto-generate personalized itineraries in 30 seconds with weather-aware recommendations.",
+    "keywords": "china transit visa, 240 hour visa free, china itinerary planner, china travel, visa free travel, beijing, shanghai, guangzhou, travel guide"
+  },
+  "accessibility": {
+    "skipToMain": "Skip to main content",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "loading": "Loading content, please wait",
+    "error": "An error occurred while loading content",
+    "countdownTimer": "Visa-free time remaining countdown",
+    "countdownProgress": "Time remaining: {progress}% of 240 hours"
+  }
+}

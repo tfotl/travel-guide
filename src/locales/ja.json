@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "title": "中国240時間",
+    "subtitle": "在华240小时，就这样玩",
+    "description": "30秒で完璧な中国旅行プランを自動生成。240時間ビザ免除旅行者専用設計。"
+  },
+  "pain": {
+    "title": "タイトなスケジュール？",
+    "subtitle": "时间紧，行程乱？"
+  },
+  "solution": {
+    "title": "30秒で自動プラン",
+    "subtitle": "30秒生成全程"
+  },
+  "features": {
+    "title": "なぜ私たち？",
+    "subtitle": "专为免签设计"
+  },
+  "social": {
+    "title": "実際の旅行者",
+    "subtitle": "真实旅客反馈"
+  },
+  "cta": {
+    "title": "最初になろう",
+    "subtitle": "抢先体验"
+  },
+  "footer": {
+    "languages": "言語"
+  },
+  "common": {
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました"
+  }
+}
